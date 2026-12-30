@@ -1,0 +1,142 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "bai1",
+            "request": "launch",
+            "mainClass": "chuongw3.bai1",
+            "projectName": "demo"
+        },
+        {
+            "type": "java",
+            "name": "Bai10_SinhVien",
+            "request": "launch",
+            "mainClass": "Bai10_SinhVien",
+            "projectName": "demo"
+        },
+        {
+            "type": "java",
+            "name": "Bai8_SanPham",
+            "request": "launch",
+            "mainClass": "Bai8_SanPham",
+            "projectName": "demo"
+        },
+        {
+            "type": "java",
+            "name": "Bai7_SanPham",
+            "request": "launch",
+            "mainClass": "Bai7_SanPham",
+            "projectName": "demo"
+        },
+        {
+            "type": "java",
+            "name": "bai6",
+            "request": "launch",
+            "mainClass": "bai6",
+            "projectName": "demo"
+        },
+        {
+            "type": "java",
+            "name": "Bai2_ArrayList",
+            "request": "launch",
+            "mainClass": "Bai2_ArrayList",
+            "projectName": "demo"
+        },
+        {
+            "type": "java",
+            "name": "bai2",
+            "request": "launch",
+            "mainClass": "bai2",
+            "projectName": "demo"
+        },
+        {
+            "type": "java",
+            "name": "bai1",
+            "request": "launch",
+            "mainClass": "bai1",
+            "projectName": "demo"
+        },
+        {
+            "type": "java",
+            "name": "Bai5_ArrayList",
+            "request": "launch",
+            "mainClass": "Bai5_ArrayList",
+            "projectName": "demo"
+        },
+        {
+            "type": "java",
+            "name": "Bai4_ArrayList",
+            "request": "launch",
+            "mainClass": "Bai4_ArrayList",
+            "projectName": "demo"
+        },
+        {
+            "type": "java",
+            "name": "Bai3_ArrayList",
+            "request": "launch",
+            "mainClass": "Bai3_ArrayList",
+            "projectName": "demo"
+        },
+        {
+            "type": "java",
+            "name": "Run Bai1",
+            "request": "launch",
+            "mainClass": "Bai1",
+            "classPaths": [
+                "${workspaceFolder}/demo/target/classes"
+            ],
+            "preLaunchTask": "Compile Java exercises",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}/demo"
+        },
+        {
+            "type": "java",
+            "name": "Run Bai2",
+            "request": "launch",
+            "mainClass": "Bai2",
+            "classPaths": [
+                "${workspaceFolder}/demo/target/classes"
+            ],
+            "preLaunchTask": "Compile Java exercises",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}/demo"
+        },
+        {
+            "type": "java",
+            "name": "Run Bai3",
+            "request": "launch",
+            "mainClass": "bai3",
+            "classPaths": [
+                "${workspaceFolder}/demo/target/classes"
+            ],
+            "preLaunchTask": "Compile Java exercises",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}/demo"
+        },
+        {
+            "type": "java",
+            "name": "Run Bai4",
+            "request": "launch",
+            "mainClass": "bai4",
+            "classPaths": [
+                "${workspaceFolder}/demo/target/classes"
+            ],
+            "preLaunchTask": "Compile Java exercises",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}/demo"
+        },
+        {
+            "type": "java",
+            "name": "Run Bai5",
+            "request": "launch",
+            "mainClass": "bai5",
+            "classPaths": [
+                "${workspaceFolder}/demo/target/classes"
+            ],
+            "preLaunchTask": "Compile Java exercises",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}/demo"
+        }
+    ]
+}

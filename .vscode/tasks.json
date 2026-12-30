@@ -1,0 +1,21 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compile Java exercises",
+            "type": "process",
+            "command": "javac",
+            "args": [
+                "-d",
+                "${workspaceFolder}/demo/target/classes",
+                "${workspaceFolder}/demo/src/main/java/Bai1.java",
+                "${workspaceFolder}/demo/src/main/java/Bai2.java",
+                "${workspaceFolder}/demo/src/main/java/bai3.java",
+                "${workspaceFolder}/demo/src/main/java/bai4.java",
+                "${workspaceFolder}/demo/src/main/java/bai5.java"
+            ],
+            "group": "build",
+            "problemMatcher": "$javac"
+        }
+    ]
+}
